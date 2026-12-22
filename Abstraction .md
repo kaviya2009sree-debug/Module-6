@@ -33,7 +33,7 @@ To create an **abstract class** named `Shape` with an **abstract method** `calcu
 
 
 ```
-python
+
 from abc import ABC, abstractmethod
 import math
 
@@ -63,11 +63,8 @@ circle = Circle()
 print("Area of Rectangle:", rectangle.calculate_area())
 print(f"Area of Circle: {circle.calculate_area():.2f}")
 ```
-
-
-
-
 ## Output
+<img width="330" height="95" alt="image" src="https://github.com/user-attachments/assets/71607b47-1ed8-4098-859d-a73e849bbc15" />
 
 ## Result
 Thus, the abstract class `Shape` was created and `calculate_area()` was implemented in the subclasses `Rectangle` and `Circle` successfully.
