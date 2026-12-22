@@ -45,8 +45,7 @@ print(ob1 < ob2)
 
 ## Output
 
-
-
+<img width="311" height="52" alt="image" src="https://github.com/user-attachments/assets/e61d9b02-362c-4a28-b1c3-91d9ea3ae5ec" />
 
 ## Result
 
