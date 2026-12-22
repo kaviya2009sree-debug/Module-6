@@ -55,6 +55,7 @@ func(mango)
 ```
 
 ## Output
+<img width="170" height="146" alt="image" src="https://github.com/user-attachments/assets/c25be29e-4aed-43bf-b2e2-6879057ed665" />
 
 
 ## Result
