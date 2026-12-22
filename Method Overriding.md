@@ -31,6 +31,7 @@ for obj in (obj_goldfish, obj_hammerhead):
 ```
 
 ## OUTPUT
+<img width="112" height="87" alt="image" src="https://github.com/user-attachments/assets/b536464d-74fd-41de-be81-b3cd7fc0e1ca" />
 
 
 ## RESULT
