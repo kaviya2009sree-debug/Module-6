@@ -36,6 +36,7 @@ rect = Rectangle()
 
 ## Output
 
+<img width="235" height="77" alt="image" src="https://github.com/user-attachments/assets/a9e6f5f0-9245-4812-88af-e5cbc9367b45" />
 
 
 ## Result
